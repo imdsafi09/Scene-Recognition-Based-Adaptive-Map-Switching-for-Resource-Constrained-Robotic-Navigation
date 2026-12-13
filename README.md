@@ -5,10 +5,12 @@ The objective is to enable **data-driven scene classification** for deciding bet
 
 ---
 
-# Note:
-This repository contains the implementation of the SceneNet module and ADAMS framework presented in the paper
-“Scene Recognition-Based Adaptive Map Switching for Resource-Constrained Robotic Navigation,”
-submitted to Engineering Applications of Artificial Intelligence (EAAI) and currently under review.
+# Paper
+This repository contains the implementation of the SceneNet module and ADAMS framework presented in:
+
+> M. Imad and S. Y. Shin, "Scene recognition-based adaptive map switching for resource-constrained robotic navigation", *Engineering Applications of Artificial Intelligence*, vol. 177, 115005, 2026. [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0952197626012881) | [doi:10.1016/j.engappai.2026.115005](https://doi.org/10.1016/j.engappai.2026.115005)
+
+If you use this work, please [cite it](#citation).
 
 ## 📖 Overview
 
@@ -130,3 +132,20 @@ ros2 run adams_switcher semantic_switcher_node
 
 ![hybrid](media/Picture3.png)
 
+## Citation
+
+If you use this code, the dataset or the models in your research, please cite:
+
+```bibtex
+@article{imad2026adams,
+  title   = {Scene recognition-based adaptive map switching for resource-constrained robotic navigation},
+  author  = {Imad, Muhammad and Shin, Soo Young},
+  journal = {Engineering Applications of Artificial Intelligence},
+  volume  = {177},
+  pages   = {115005},
+  year    = {2026},
+  issn    = {0952-1976},
+  doi     = {10.1016/j.engappai.2026.115005},
+  url     = {https://www.sciencedirect.com/science/article/pii/S0952197626012881}
+}
+```
