@@ -137,15 +137,16 @@ ros2 run adams_switcher semantic_switcher_node
 If you use this code, the dataset or the models in your research, please cite:
 
 ```bibtex
-@article{imad2026adams,
-  title   = {Scene recognition-based adaptive map switching for resource-constrained robotic navigation},
-  author  = {Imad, Muhammad and Shin, Soo Young},
-  journal = {Engineering Applications of Artificial Intelligence},
-  volume  = {177},
-  pages   = {115005},
-  year    = {2026},
-  issn    = {0952-1976},
-  doi     = {10.1016/j.engappai.2026.115005},
-  url     = {https://www.sciencedirect.com/science/article/pii/S0952197626012881}
+@article{IMAD2026115005,
+  title    = {Scene recognition-based adaptive map switching for resource-constrained robotic navigation},
+  author   = {Muhammad Imad and Soo Young Shin},
+  journal  = {Engineering Applications of Artificial Intelligence},
+  volume   = {177},
+  pages    = {115005},
+  year     = {2026},
+  issn     = {0952-1976},
+  doi      = {10.1016/j.engappai.2026.115005},
+  url      = {https://www.sciencedirect.com/science/article/pii/S0952197626012881},
+  keywords = {Adaptive mapping, Scene recognition, Hybrid convolutional neural network-transformer, Autonomous navigation, Sensor fusion, Robotics}
 }
 ```
